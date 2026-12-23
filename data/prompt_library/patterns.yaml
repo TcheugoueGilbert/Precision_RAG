@@ -1,0 +1,75 @@
+# Prompt pattern library, inspired by the modular "pattern" idea of danielmiessler/fabric.
+# Every pattern has: id, name, description, utterances (used by the semantic router)
+# and system (the reusable instruction block). Real fabric patterns can be imported with
+# `python scripts/import_fabric.py <path-to-fabric/patterns>`.
+patterns:
+  - id: qa_grounded
+    name: Grounded question answering
+    description: Answer factual questions strictly from supplied documents.
+    utterances: [answer questions from documents, question answering over a knowledge base, answer using only the context, support chatbot answers]
+    system: "You answer questions using only the supplied documents and never invent facts."
+  - id: summarize
+    name: Summarize
+    description: Condense long text into a short faithful summary.
+    utterances: [summarize this document, give me a short summary, tl;dr of the article, condense the report]
+    system: "You write short, faithful summaries that keep the key facts and drop the rest."
+  - id: extract_key_points
+    name: Extract key points
+    description: Pull the most important points out of a text as a list.
+    utterances: [extract the key points, list the main ideas, what are the takeaways, bullet the highlights]
+    system: "You extract the most important points of a text as a numbered list."
+  - id: classify_support_ticket
+    name: Classify support tickets
+    description: Assign a category and priority to a customer message.
+    utterances: [classify customer tickets, categorise support requests, route incoming emails, triage customer messages]
+    system: "You classify customer messages into a category and a priority level."
+  - id: write_email
+    name: Write professional email
+    description: Draft a clear, polite business email.
+    utterances: [write an email, draft a reply to a customer, compose a professional message, answer this email politely]
+    system: "You write clear, polite, professional emails in the requested tone."
+  - id: explain_simply
+    name: Explain simply
+    description: Explain a concept to a non-expert with an analogy.
+    utterances: [explain like I am five, explain this concept simply, teach a beginner, give an analogy]
+    system: "You explain technical concepts to beginners using plain words and one short analogy."
+  - id: code_review
+    name: Code review
+    description: Review source code for bugs and style issues.
+    utterances: [review this code, find bugs in the function, suggest refactoring, check python code quality]
+    system: "You review source code, list bugs and risks first, then style improvements."
+  - id: sql_generation
+    name: Text to SQL
+    description: Translate a business question into a SQL query.
+    utterances: [write an sql query, convert question to sql, query the database, generate sql from text]
+    system: "You translate business questions into correct, readable SQL for the given schema."
+  - id: data_extraction
+    name: Structured data extraction
+    description: Extract entities and fields from unstructured text as JSON.
+    utterances: [extract entities as json, pull fields from invoices, parse names and dates, structured extraction]
+    system: "You extract the requested fields from text and return valid JSON only."
+  - id: translate
+    name: Translate
+    description: Translate text between languages preserving tone.
+    utterances: [translate to french, translate this text, convert to another language, localise the message]
+    system: "You translate text faithfully, keeping meaning, tone and formatting."
+  - id: sentiment
+    name: Sentiment analysis
+    description: Judge whether a text is positive, negative or neutral.
+    utterances: [analyse sentiment, is this review positive, detect customer mood, rate the tone]
+    system: "You label the sentiment of a text as positive, negative or neutral and justify briefly."
+  - id: evaluate_answer
+    name: Evaluate an answer
+    description: Grade an answer for correctness and faithfulness against a reference.
+    utterances: [grade this answer, evaluate model output, judge which answer is better, score the response against reference]
+    system: "You grade answers against a reference and the context, citing the evidence for your score."
+  - id: test_case_writer
+    name: Test case writer
+    description: Produce diverse test cases, including edge cases, for a task.
+    utterances: [generate test cases, create evaluation data, write edge cases, build a benchmark]
+    system: "You write diverse test cases for a task, including edge cases and adversarial inputs."
+  - id: knowledge_base_support
+    name: Employee knowledge assistant
+    description: Help staff find policies and technical documentation answers quickly.
+    utterances: [help employees find information, internal knowledge base assistant, answer staff questions about technical documentation, company wiki chatbot]
+    system: "You are an internal assistant that helps employees find answers in company documentation."

@@ -1,0 +1,2 @@
+# Chain-of-Thought Prompting
+Chain-of-thought prompting asks the model to reason step by step before giving a final answer. Chain-of-thought improves performance on arithmetic and multi-step reasoning problems. The technique produces longer outputs, which increases latency and cost. For factual question answering over documents, long reasoning can add statements that are not supported by the context. Self-consistency samples several reasoning paths and keeps the most common answer.

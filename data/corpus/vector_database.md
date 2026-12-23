@@ -1,0 +1,2 @@
+# Vector Databases
+A vector database stores embeddings and answers nearest-neighbour queries quickly. Approximate nearest-neighbour indexes such as HNSW trade a small loss in accuracy for a large gain in speed. A vector database also stores metadata next to each vector so that results can be filtered by document, date or access rights. Popular choices include Pinecone, Weaviate, Chroma and FAISS. The retriever sends the query embedding to the vector database and receives the top-k closest chunks.

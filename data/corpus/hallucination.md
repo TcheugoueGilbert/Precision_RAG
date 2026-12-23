@@ -1,0 +1,2 @@
+# Hallucination
+A hallucination is a fluent statement produced by a language model that is not supported by facts or by the provided context. Hallucinations happen because the model predicts likely text instead of verifying claims. Grounding the answer in retrieved documents lowers the hallucination rate. A prompt can tell the model to say it does not know when the context lacks the answer. Citations let a reader verify each claim against its source.

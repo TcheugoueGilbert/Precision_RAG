@@ -1,0 +1,2 @@
+# Text Embeddings
+An embedding is a dense numerical vector that represents the meaning of a piece of text. Embedding models place semantically similar texts close together in vector space. Cosine similarity compares two embeddings by measuring the angle between their vectors. Embeddings let a retriever find relevant passages even when the query and the passage share few exact words. The choice of embedding model strongly affects retrieval quality and index cost.

@@ -1,0 +1,13 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+PyYAML>=6.0
+matplotlib>=3.8
+plotly>=5.20
+fastapi>=0.110
+uvicorn>=0.29
+streamlit>=1.50
+python-dotenv>=1.0
+# Optional — only for PROMPTLY_LLM_BACKEND=openai / PROMPTLY_EMBEDDING_BACKEND=openai
+# openai>=1.30

@@ -1,0 +1,2 @@
+# Document Chunking
+Chunking is the process of splitting long documents into smaller passages before indexing. Chunk size controls the trade-off between precision and context, because small chunks match queries precisely while large chunks keep more surrounding information. Overlap between neighbouring chunks prevents a fact from being cut in half at a boundary. Many production systems split text on sentence or paragraph boundaries instead of fixed character counts. Each chunk keeps metadata such as the document title so that answers can cite their source.

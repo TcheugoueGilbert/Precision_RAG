@@ -1,0 +1,59 @@
+{
+  "llm": "simulated",
+  "description": "Answer employees' questions about prompt engineering, retrieval-augmented generation and LLM evaluation using only the company knowledge base. Answers must be accurate, grounded in the documents and concise.",
+  "retrieval": {
+    "context_recall": 1.0,
+    "context_precision": 0.45833333333333326,
+    "n_cases": 32
+  },
+  "settings": {
+    "llm_backend": "simulated",
+    "embedding_backend": "tfidf",
+    "openai_model": "gpt-4o-mini",
+    "openai_embedding_model": "text-embedding-3-small",
+    "openai_base_url": "",
+    "top_k": 3,
+    "chunk_words": 70,
+    "chunk_overlap": 15,
+    "n_candidates": 12,
+    "min_alignment": 0.25,
+    "n_battles": 800,
+    "elo_k": 24.0,
+    "tie_epsilon": 0.02,
+    "seed": 42,
+    "corpus_dir": "/home/claude/precision-rag/data/corpus",
+    "library_dir": "/home/claude/precision-rag/data/prompt_library",
+    "output_dir": "/home/claude/precision-rag/outputs"
+  },
+  "best_prompt": {
+    "id": "p11",
+    "name": "full_stack"
+  },
+  "n_candidates": 12,
+  "n_in_arena": 12,
+  "n_cases": 38,
+  "n_battles": 800,
+  "top3": [
+    {
+      "rank": 1,
+      "id": "p11",
+      "name": "full_stack",
+      "elo": 1170.711,
+      "mean_score": 0.847
+    },
+    {
+      "rank": 2,
+      "id": "p06",
+      "name": "terse_grounded",
+      "elo": 1150.859,
+      "mean_score": 0.847
+    },
+    {
+      "rank": 3,
+      "id": "p10",
+      "name": "pattern_adapted",
+      "elo": 1082.899,
+      "mean_score": 0.797
+    }
+  ]
+}

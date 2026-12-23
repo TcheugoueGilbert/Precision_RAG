@@ -1,0 +1,2 @@
+# Retrieval-Augmented Generation
+Retrieval-augmented generation (RAG) is a technique that supplies a language model with external documents at query time. A RAG system retrieves passages relevant to the user question and inserts them into the prompt. RAG reduces hallucinations because the model can ground its answer in retrieved evidence. RAG allows knowledge to be updated by changing the document index instead of retraining the model. Enterprise RAG systems add access control, monitoring and evaluation around the retrieval and generation steps.

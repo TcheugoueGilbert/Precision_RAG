@@ -1,0 +1,2 @@
+# LLM as a Judge
+LLM-as-a-judge uses a strong language model to grade or compare the outputs of other systems. In a pairwise setting the judge sees two answers and picks the better one or declares a tie. Judges can show position bias, favouring the answer that appears first. Swapping the order of the two answers and averaging the verdicts reduces position bias. Judge verdicts are cheaper than human labels but should be calibrated against a small human-labelled sample.

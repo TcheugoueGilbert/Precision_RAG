@@ -1,0 +1,2 @@
+# Semantic Router
+A semantic router maps a user query to the closest route by comparing embeddings instead of calling a language model. Each route is defined by a few example utterances. The router returns the route whose utterances are most similar to the query. Routing is fast and cheap, which makes it suitable for choosing a prompt template or a tool. A similarity threshold lets the router answer that no route matches.

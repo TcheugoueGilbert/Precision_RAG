@@ -1,0 +1,2 @@
+# TrueSkill and Glicko
+TrueSkill is a Bayesian rating system that models each player skill as a normal distribution with a mean and an uncertainty. TrueSkill can rate matches that involve several teams or several players. The Glicko system extends ELO with a rating deviation that measures how reliable a rating is. Glicko-2 adds a volatility term that captures how erratic a player performance is. Both systems let ratings of rarely tested players change faster than ratings of well tested players.

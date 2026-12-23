@@ -1,0 +1,2 @@
+# LangChain
+LangChain is a framework for building applications powered by language models. A chain is a sequence of components such as a prompt template, a model and an output parser. LangChain provides retrievers, vector store wrappers and document loaders for RAG pipelines. The framework lets developers swap models and vector databases with little code change. Teams often pair LangChain with an evaluation library to measure each component.

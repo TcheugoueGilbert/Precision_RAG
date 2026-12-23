@@ -1,0 +1,2 @@
+# Prompt Engineering
+Prompt engineering is the craft of designing instructions that guide a language model toward a desired output. Small wording changes in a prompt can lead to very different answers. A good prompt states the role, the task, the constraints and the expected output format. Prompts should be tested on many examples because a prompt that works on one input may fail on another. Automatic prompt engineering uses a language model to propose and refine prompts instead of writing them by hand.

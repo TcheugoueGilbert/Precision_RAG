@@ -1,0 +1,2 @@
+# Few-shot Prompting
+Few-shot prompting adds a small number of worked examples to the prompt. The examples show the model the expected input and output format. Few-shot prompting often improves accuracy on tasks where the output style matters. The examples should be diverse and representative because the model tends to copy their pattern. Each example consumes tokens, so the number of examples is limited by the context window.

@@ -1,0 +1,2 @@
+# Monte Carlo Matchmaking
+Monte Carlo matchmaking selects the pairs of prompts that fight each other by random sampling. Sampling pairs with similar ratings gives more information per match than pairing a strong prompt with a weak one. A penalty on pairs that already met often keeps the tournament balanced. Monte Carlo methods estimate quantities by repeating random experiments many times. Bootstrapping the battle order with random permutations gives a confidence interval for each rating.

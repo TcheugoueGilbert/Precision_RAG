@@ -1,0 +1,2 @@
+# Bradley-Terry Model
+The Bradley-Terry model estimates the strength of each item from pairwise comparisons. The model states that the probability that item i beats item j is proportional to the strength of i divided by the sum of both strengths. Bradley-Terry strengths are fitted by maximum likelihood with an iterative algorithm. Unlike ELO, the fitted strengths do not depend on the order in which the matches were played. Chatbot leaderboards use Bradley-Terry fits to rank language models from human votes.

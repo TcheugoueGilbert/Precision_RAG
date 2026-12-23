@@ -1,0 +1,2 @@
+# RAG Evaluation Metrics
+Faithfulness measures whether every claim in an answer is supported by the retrieved context. Answer relevancy measures how directly the answer addresses the question. Context recall measures whether the retrieved passages contain the information needed to answer. Context precision measures the share of retrieved passages that are actually useful. The RAGAS framework popularised these reference-free and reference-based metrics for RAG evaluation.

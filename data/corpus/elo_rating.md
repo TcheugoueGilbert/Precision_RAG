@@ -1,0 +1,2 @@
+# ELO Rating System
+The ELO rating system assigns each competitor a numerical rating that is updated after every match. The expected score of a competitor is computed from the rating difference between the two players. A player who beats a stronger opponent gains more points than a player who beats a weaker opponent. The K-factor controls how fast ratings move after each match. ELO was designed for chess and is now used to rank players, teams and language model outputs.

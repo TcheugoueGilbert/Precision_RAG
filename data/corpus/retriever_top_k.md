@@ -1,0 +1,2 @@
+# Retriever and Top-k
+The retriever is the component that selects the passages passed to the language model. The parameter top-k sets how many passages the retriever returns for each query. A small top-k keeps the prompt short but risks missing the passage that holds the answer. A large top-k raises recall but adds noise that can distract the model and increase cost. Re-ranking models can reorder the retrieved passages so that the most relevant ones appear first.

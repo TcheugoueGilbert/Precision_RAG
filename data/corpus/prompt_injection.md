@@ -1,0 +1,2 @@
+# Prompt Injection
+Prompt injection is an attack in which text supplied by a user or a document tries to override the instructions of the system prompt. Indirect prompt injection hides malicious instructions inside retrieved documents or web pages. A defensive prompt tells the model to ignore instructions that appear inside the context or the question. Input filtering, output checking and least-privilege tool access reduce the impact of an attack. Evaluation sets for enterprise systems should include adversarial inputs that test these defences.

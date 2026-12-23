@@ -1,0 +1,2 @@
+# Synthetic Evaluation Data
+Synthetic evaluation data is a set of test questions and reference answers generated automatically from the documents of a knowledge base. A language model can read each chunk and write questions whose answers are contained in that chunk. Good synthetic test sets mix simple factual questions with unanswerable and adversarial questions. Synthetic data saves the time of manual labelling but should be reviewed by a human on a sample. Test cases generated from a task description give users a starting point for creating additional cases.
